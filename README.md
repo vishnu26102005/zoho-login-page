@@ -1,4 +1,4 @@
-# 💫 About Me:
+
 The Employees Details App is a full-stack web application designed to manage employee information efficiently using RESTful APIs. The application enables users to perform core CRUD (Create, Read, Update, Delete) operations on employee records, making it suitable for small organizations, academic projects, and backend API practice.
 
 
